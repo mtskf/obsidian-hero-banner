@@ -5,6 +5,6 @@
 	"minAppVersion": "0.15.0",
 	"description": "Displays banner image from frontmatter as a hero image.",
 	"author": "Antigravity",
-	"authorUrl": "",
+	"authorUrl": "https://github.com/mtskf/obsidian-hero-banner",
 	"isDesktopOnly": false
 }
