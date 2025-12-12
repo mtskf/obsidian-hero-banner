@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-hero-banner",
+	"name": "Hero Banner",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Displays banner image from frontmatter as a hero image.",
+	"author": "Antigravity",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
